@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f0e9">
+  <meta name="description" content="Свадебное приглашение Анастасии и Михаила — 17 июля 2027 года, 15:30, Южные ворота, Курск.">
+  <title>Анастасия & Михаил — свадебное приглашение</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f7f2ec;--ink:#55483e;--muted:#8d7b6c;--gold:#b99a79;--line:#dfd2c4;--white:#fffdf9}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,Arial,sans-serif;font-weight:300}
+    .page{max-width:780px;margin:0 auto;padding:24px 18px 70px}.hero{min-height:90vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,253,249,.88),rgba(239,228,216,.72)),radial-gradient(ellipse at 50% 0%,#fff 0%,transparent 65%);padding:56px 22px}
+    .hero:before,.hero:after{content:"✧";position:absolute;color:#c7ae96;font-size:42px;opacity:.65}.hero:before{top:35px;left:35px}.hero:after{bottom:35px;right:35px}
+    .eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:10px;color:var(--muted)}h1,h2,.script{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}h1{font-size:clamp(54px,11vw,92px);line-height:.85;margin:34px 0 12px;color:#6b5748}h1 span{display:block;font-size:.55em;color:var(--gold);margin:14px 0} .intro{max-width:430px;margin:28px auto 0;line-height:1.9;font-size:13px;color:var(--muted)}
+    .date{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;letter-spacing:.12em;margin-top:38px}.time{font-size:12px;letter-spacing:.24em;margin-top:8px;color:var(--muted)}.ornament{width:90px;height:1px;background:var(--gold);margin:26px auto}
+    section{padding:66px 10px;text-align:center}.section-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}h2{font-size:42px;margin:12px 0 20px;color:#6b5748}.copy{font-size:13px;line-height:1.9;color:var(--muted);max-width:500px;margin:0 auto}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:490px;margin:30px auto 0}.unit{padding:18px 6px;border:1px solid var(--line);background:rgba(255,253,249,.55)}.num{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;color:#806a57}.unit small{display:block;margin-top:4px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+    .venue{background:rgba(255,253,249,.62);border:1px solid var(--line);padding:34px 20px}.venue-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;margin:10px 0}.address{font-size:12px;line-height:1.8;color:var(--muted)}.map{width:100%;height:330px;border:0;margin-top:24px;filter:grayscale(.25) sepia(.12)}.map-link{display:inline-block;margin-top:18px;padding:13px 22px;border:1px solid var(--gold);color:#745d49;text-decoration:none;font-size:10px;letter-spacing:.14em;text-transform:uppercase;transition:.2s}.map-link:hover{background:#eadfd3}
+    footer{text-align:center;padding:35px 10px 10px;color:var(--gold);font-family:'Cormorant Garamond',Georgia,serif;font-size:25px} .heart{font-size:14px;color:#b78f82;margin-top:14px}
+    @media(max-width:480px){.page{padding:12px 10px 40px}.hero{min-height:82vh;padding:44px 15px}.hero:before{top:18px;left:18px}.hero:after{bottom:18px;right:18px}section{padding:50px 5px}h2{font-size:36px}.countdown{gap:6px}.unit{padding:14px 3px}.num{font-size:30px}.map{height:280px}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Приглашение на свадьбу</div>
+        <h1>Анастасия<span>&</span>Михаил</h1>
+        <div class="ornament"></div>
+        <p class="intro">С огромной радостью приглашаем вас разделить с нами один из самых важных и счастливых дней нашей жизни.</p>
+        <div class="date">17 · 07 · 2027</div>
+        <div class="time">СУББОТА · 15:30</div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-label">До нашей встречи осталось</div>
+      <h2>Считаем дни</h2>
+      <p class="copy">Будем ждать этого дня вместе с вами!</p>
+      <div class="countdown" aria-label="Обратный отсчёт">
+        <div class="unit"><span class="num" id="days">—</span><small>дней</small></div>
+        <div class="unit"><span class="num" id="hours">—</span><small>часов</small></div>
+        <div class="unit"><span class="num" id="minutes">—</span><small>минут</small></div>
+        <div class="unit"><span class="num" id="seconds">—</span><small>секунд</small></div>
+      </div>
+    </section>
+
+    <section class="venue">
+      <div class="section-label">Место встречи</div>
+      <h2>Будем праздновать вместе</h2>
+      <div class="venue-name">Южные ворота</div>
+      <div class="address">Курская область, Курский район,<br>д. Кукуевка, Промышленный переулок, 4<br><br><strong>Начало в 15:30</strong></div>
+      <iframe class="map" title="Карта — Южные ворота, Курск" loading="lazy" src="https://maps.google.com/maps?q=%D0%AE%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0%2C%20%D0%B4.%20%D0%9A%D1%83%D0%BA%D1%83%D0%B5%D0%B2%D0%BA%D0%B0%2C%20%D0%9A%D1%83%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%9F%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%204&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+      <a class="map-link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%AE%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0%2C%20%D0%B4.%20%D0%9A%D1%83%D0%BA%D1%83%D0%B5%D0%B2%D0%BA%D0%B0%2C%20%D0%9A%D1%83%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%9F%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%204">Открыть в Яндекс Картах</a>
+    </section>
+
+    <section>
+      <div class="section-label">С любовью</div>
+      <h2>До встречи на свадьбе!</h2>
+      <p class="copy">Ваше присутствие станет для нас самым дорогим подарком.</p>
+      <div class="heart">♥</div>
+    </section>
+    <footer>Анастасия & Михаил</footer>
+  </main>
+  <script>
+    // Курск: московское время UTC+3. Целевая дата — 17 июля 2027, 15:30.
+    const target = Date.UTC(2027, 6, 17, 12, 30, 0);
+    const pad = n => String(n).padStart(2, '0');
+    function tick(){
+      let diff = Math.max(0, target - Date.now());
+      const d = Math.floor(diff / 86400000); diff %= 86400000;
+      const h = Math.floor(diff / 3600000); diff %= 3600000;
+      const m = Math.floor(diff / 60000); diff %= 60000;
+      const s = Math.floor(diff / 1000);
+      document.getElementById('days').textContent = d;
+      document.getElementById('hours').textContent = pad(h);
+      document.getElementById('minutes').textContent = pad(m);
+      document.getElementById('seconds').textContent = pad(s);
+    }
+    tick(); setInterval(tick, 1000);
+  </script>
+</body>
+</html>
