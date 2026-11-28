@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>RSVP form registration</title>
+  </head>
+  <body>
+    <form
+      name="rsvp"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="rsvp" />
+      <input name="name" />
+      <input name="phone" type="tel" />
+      <input name="attendance" type="radio" value="Приду" />
+      <input name="attendance" type="radio" value="Не смогу" />
+      <input name="guests" type="number" />
+      <input name="drinks" />
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
+  </body>
+</html>

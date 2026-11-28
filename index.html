@@ -21,11 +21,43 @@
     .venue{background:rgba(255,253,249,.62);border:1px solid var(--line);padding:34px 20px}.venue-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;margin:10px 0}.address{font-size:12px;line-height:1.8;color:var(--muted)}.map{width:100%;height:330px;border:0;margin-top:24px;filter:grayscale(.25) sepia(.12)}.map-link{display:inline-block;margin-top:18px;padding:13px 22px;border:1px solid var(--gold);color:#745d49;text-decoration:none;font-size:10px;letter-spacing:.14em;text-transform:uppercase;transition:.2s}.map-link:hover{background:#eadfd3}
     footer{text-align:center;padding:35px 10px 10px;color:var(--gold);font-family:'Cormorant Garamond',Georgia,serif;font-size:25px} .heart{font-size:14px;color:#b78f82;margin-top:14px}
     @media(max-width:480px){.page{padding:12px 10px 40px}.hero{min-height:82vh;padding:44px 15px}.hero:before{top:18px;left:18px}.hero:after{bottom:18px;right:18px}section{padding:50px 5px}h2{font-size:36px}.countdown{gap:6px}.unit{padding:14px 3px}.num{font-size:30px}.map{height:280px}}
+  
+    /* Нежная голубая свадебная тема */
+    :root{--paper:#eaf4fa;--ink:#506a80;--muted:#71899c;--gold:#c49b73;--line:#c9dce8;--white:#fbfdff}
+    body{background:linear-gradient(180deg,#eff7fb,#e5f1f8 55%,#f4f8fb);color:var(--ink)}
+    .page{max-width:900px}
+    .hero{isolation:isolate;min-height:92vh;border-color:rgba(143,177,198,.45);background:radial-gradient(ellipse at center,#fff 0%,rgba(246,251,254,.96) 46%,rgba(220,237,247,.7) 100%);box-shadow:0 24px 70px rgba(90,130,155,.08)}
+    .hero-florals{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;animation:floralIn 1.8s ease-out both,floralFloat 9s ease-in-out 1.8s infinite}
+    .hero>div{position:relative;z-index:1;padding:20px}
+    .hero h1{color:#536e84;text-shadow:0 2px 18px rgba(255,255,255,.9)}
+    .hero h1 span{color:#c49b73}
+    .hero:before,.hero:after{color:#c49b73}
+    section{animation:softIn 1s ease-out both}
+    .unit{border-radius:16px;border-color:#c9dce8;background:rgba(255,255,255,.68);box-shadow:0 12px 30px rgba(90,130,155,.07);backdrop-filter:blur(8px)}
+    .venue{background:linear-gradient(135deg,#83a9c1,#a8c3d4);border-color:#b7cfdd;color:white;border-radius:4px}
+    .venue .section-label,.venue h2,.venue .venue-name,.venue .address{color:white}
+    .map-link{color:#fff;border-color:rgba(255,255,255,.8)}
+    .map-link:hover{background:rgba(255,255,255,.18)}
+    footer{color:#7899af}
+    .petal-layer{position:fixed;inset:0;z-index:10;overflow:hidden;pointer-events:none}
+    .petal{position:absolute;top:-24px;left:var(--x);width:9px;height:14px;border-radius:80% 10% 80% 10%;background:linear-gradient(135deg,#fff8f4,#e8bec0);opacity:0;filter:drop-shadow(0 2px 2px rgba(80,110,130,.12));animation:petalFall var(--speed) linear var(--delay) infinite}
+    .petal:nth-child(1){--x:7%;--speed:18s;--delay:-8s}.petal:nth-child(2){--x:16%;--speed:22s;--delay:-13s}.petal:nth-child(3){--x:25%;--speed:20s;--delay:-4s}.petal:nth-child(4){--x:34%;--speed:24s;--delay:-18s}.petal:nth-child(5){--x:43%;--speed:19s;--delay:-10s}.petal:nth-child(6){--x:52%;--speed:23s;--delay:-6s}.petal:nth-child(7){--x:61%;--speed:21s;--delay:-15s}.petal:nth-child(8){--x:70%;--speed:25s;--delay:-9s}.petal:nth-child(9){--x:79%;--speed:19s;--delay:-2s}.petal:nth-child(10){--x:88%;--speed:22s;--delay:-12s}.petal:nth-child(11){--x:95%;--speed:20s;--delay:-5s}
+    @keyframes petalFall{0%{transform:translate(0,-5vh) rotate(0);opacity:0}10%{opacity:.6}50%{transform:translate(35px,52vh) rotate(250deg)}90%{opacity:.45}100%{transform:translate(-28px,110vh) rotate(550deg);opacity:0}}
+    @keyframes floralIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+    @keyframes floralFloat{0%,100%{transform:scale(1) translateY(0)}50%{transform:scale(1.012) translateY(-5px)}}
+    @keyframes softIn{from{opacity:.72}to{opacity:1}}
+    @media(max-width:600px){.hero{min-height:84vh;padding:38px 12px}.hero-florals{object-fit:cover;transform:scale(1.12)}.hero>div{padding:10px}.page{padding:12px 10px 40px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
   </style>
 </head>
 <body>
   <main class="page">
+    <div class="petal-layer" aria-hidden="true">
+      <i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i>
+    </div>
     <header class="hero">
+      <img class="hero-florals" src="/floral-frame.png" alt="" aria-hidden="true">
       <div>
         <div class="eyebrow">Приглашение на свадьбу</div>
         <h1>Анастасия<span>&</span>Михаил</h1>
